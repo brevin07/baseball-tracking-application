@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+strawberry-graphql
+sqlalchemy
+pymysql
+pymongo
+pydantic-settings
+cryptography
+pywebview
